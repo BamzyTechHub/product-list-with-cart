@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Product list with cart</title>
+  <link rel="stylesheet" href="./style.css">
+
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+
+  </head>
+<body>
+
+<!-- main product section -->
+<main>
+  <div class="products-section">
+    <h1>Desserts</h1>
+    <!--my products will go here from my .JSON -->
+  </div>
+
+<!-- cart panel -->
+  <div class="cart-panel">
+  <h2>Your Cart (<span id="cart-count">0</span>)</h2>
+  
+  <div class="cart-empty">
+    <img src="./assets/images/illustration-empty-cart.svg" alt="empty cart">
+    <p>Your added items will appear here</p>
+  </div>
+</div>
+</main>
+
+<div class="attribution">
+  Challenge by <a href="#">A Mentor</a>. 
+  Coded by <a href="#">Bamise Ezekiel</a>.
+</div>
+
+<div class="modal-overlay" id="modal" style="display:none;">
+  <div class="modal">
+    <img src="./assets/images/icon-order-confirmed.svg" alt="order confirmed">
+    <h2>Order Confirmed</h2>
+    <p>We hope you enjoy your food!</p>
+    
+    <div class="modal-items" id="modal-items">
+      <!-- order items will go here -->
+    </div>
+    
+    <button class="new-order-btn" id="new-order-btn">Start New Order</button>
+  </div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
